@@ -23,6 +23,8 @@ namespace godot {
         BloomGlareEffect();
         ~BloomGlareEffect();
 
+        RID kernelTexture;
+
         void set_psf(const Ref<PSFProvider> &p_psf);
         Ref<PSFProvider> get_psf() const;
 

@@ -41,4 +41,5 @@ Ref<Texture2D> PSFProvider::get_kernel_texture() const {
 void PSFProvider::bake() {
     // TODO: normalize kernel_texture and produce a padded, centered
     // kernel buffer here (see implementation guide Part 5 S5.1).
+
 }

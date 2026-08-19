@@ -20,3 +20,5 @@ demo/.godot/
 
 # IDE
 .idea/
+/CMakeLists.txt
+cmake-build-debug/
